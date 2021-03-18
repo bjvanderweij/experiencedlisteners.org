@@ -23,7 +23,7 @@ author:
   name: Bastiaan van der Weij
   email: web@bvanderweij.nl
 description: >- # this means to ignore newlines until "baseurl:"
-  On this website, I'm collecting code, materials, and random tidbits related to my PhD thesis on modelling enculturation in rhythm perception.
+  Code, materials, random tidbits on modelling music perception
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "www.experiencedlisteners.org" # the base hostname & protocol for your site, e.g. http://example.com
 powered_by: false

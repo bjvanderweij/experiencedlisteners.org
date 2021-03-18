@@ -1,9 +1,9 @@
 // Get JSON data
-treeJSON = d3.json("area_tree.json", function(error, treeData) {
+treeJSON = d3.json("area-tree.json", function(error, treeData) {
 
     // Calculate total nodes, max label length
     var totalNodes = 0;
-    var maxLabelLength = 0;
+    var maxLabelLength = 40;
     // variables for drag/drop
     var selectedNode = null;
     var draggingNode = null;
@@ -47,7 +47,7 @@ treeJSON = d3.json("area_tree.json", function(error, treeData) {
     // Call visit function to establish maxLabelLength
     visit(treeData, function(d) {
         totalNodes++;
-        maxLabelLength = Math.max(d.name.length, maxLabelLength);
+        maxLabelLength = Math.max(d.name.length);
 
     }, function(d) {
         return d.children && d.children.length > 0 ? d.children : null;
