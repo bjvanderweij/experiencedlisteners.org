@@ -1,0 +1,568 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+	"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+	xmlns:xlink="http://www.w3.org/1999/xlink"
+	xml:space='preserve' color="black"
+	width="7.38in" height="2.94in" viewBox="0 0 531 212">
+<title>/tmp/tmp.yepOhvl7ZA (1) tune 1</title>
+<!-- Creator: abcm2ps-7.8.9 -->
+<!-- CreationDate: Mar 15, 2017 18:23 -->
+<!-- CommandLine: /tmp/tmp.yepOhvl7ZA -g -O /home/bastiaan/projects/metre-perception/notebooks/scores/shanx063.svg -->
+<g transform="scale(0.750)" stroke-width="0.70" font-family="Times" font-size="20.00">
+<text x="354.13" y="21.67" text-anchor="middle">Maicai</text>
+<path stroke="currentColor" fill="none"
+	d="M165.93 99.31v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M278.53 99.31v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M386.23 99.31v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M464.83 99.31v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M584.23 99.31v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M694.93 99.31v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M13.33 99.31h681.60m-681.60 -6h681.60m-681.60 -6h681.60m-681.60 -6h681.60m-681.60 -6h681.60"/>
+<path stroke="currentColor" fill="none" stroke-dasharray="5,5"
+	d="M75.33 67.01c24.72 -17.91 341.47 -16.69 366.19 1.40"/>
+<path stroke="currentColor" fill="none" stroke-dasharray="5,5"
+	d="M484.33 73.51c17.03 -12.98 191.52 -13.68 208.55 -0.84"/>
+<defs>
+<path id="utclef" fill="currentColor" d="m-50 -90
+	c-72 -41 -72 -158 52 -188
+	c150 -10 220 188 90 256
+	c-114 52 -275 0 -293 -136
+	c-15 -181 93 -229 220 -334
+	c88 -87 79 -133 62 -210
+	c-51 33 -94 105 -89 186
+	c17 267 36 374 49 574
+	c6 96 -19 134 -77 135
+	c-80 1 -126 -93 -61 -133
+	c85 -41 133 101 31 105
+	c23 17 92 37 90 -92
+	c-10 -223 -39 -342 -50 -617
+	c0 -90 0 -162 96 -232
+	c56 72 63 230 22 289
+	c-74 106 -257 168 -255 316
+	c9 153 148 185 252 133
+	c86 -65 29 -192 -80 -176
+	c-71 12 -105 67 -59 124"/>
+<use id="tclef" transform="scale(0.045)"
+	xlink:href="#utclef"/>
+</defs>
+<use x="25.33" y="99.31" xlink:href="#tclef"/>
+<defs>
+<path id="uflat" fill="currentColor" d="
+	m100 -746
+	h32
+	v734
+	l-32 4
+	m32 -332
+	c46 -72 152 -90 208 -20
+	c100 110 -120 326 -208 348
+	m0 -28
+	c54 0 200 -206 130 -290
+	c-50 -60 -130 -4 -130 34"/>
+<use id="ft0" transform="translate(-3.5,3.5) scale(0.018)"
+	xlink:href="#uflat"/>
+</defs>
+<use x="40.33" y="87.31" xlink:href="#ft0"/>
+<g font-family="serif" font-size="16" font-weight="bold" font-style="normal"
+	transform="translate(56.33,99.31) scale(1.2,1)">
+	<text y="-1" text-anchor="middle">4</text>
+	<text y="-13" text-anchor="middle">2</text>
+</g>
+<defs>
+<ellipse id="hd" rx="4.1" ry="2.9"
+	transform="rotate(-20)" fill="currentColor"/>
+</defs>
+<use x="74.33" y="75.31" xlink:href="#hd"/>
+<path d="M70.83 75.31v20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M70.83 95.31c0.6 -5.6 9.6 -9 5.6 -18.4
+	c1.6 6 -1.3 11.6 -5.6 12.8
+"/>
+<use x="95.83" y="84.31" xlink:href="#hd"/>
+<path d="M92.33 84.31v22.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M92.33 106.31c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+M92.33 100.91c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+"/>
+<use x="111.43" y="84.31" xlink:href="#hd"/>
+<path d="M107.93 84.31v22.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M107.93 106.31c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+M107.93 100.91c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+"/>
+<use x="126.93" y="75.31" xlink:href="#hd"/>
+<path d="M123.43 75.31v20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M123.43 95.31c0.6 -5.6 9.6 -9 5.6 -18.4
+	c1.6 6 -1.3 11.6 -5.6 12.8
+"/>
+<use x="148.43" y="84.31" xlink:href="#hd"/>
+<path d="M144.93 84.31v20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M144.93 104.31c0.6 -5.6 9.6 -9 5.6 -18.4
+	c1.6 6 -1.3 11.6 -5.6 12.8
+"/>
+<use x="178.43" y="84.31" xlink:href="#hd"/>
+<path d="M174.93 84.31v22.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M174.93 106.31c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+M174.93 100.91c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+"/>
+<use x="194.03" y="87.31" xlink:href="#hd"/>
+<path d="M190.53 87.31v22.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M190.53 109.31c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+M190.53 103.91c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+"/>
+<use x="209.53" y="84.31" xlink:href="#hd"/>
+<path d="M206.03 84.31v22.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M206.03 106.31c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+M206.03 100.91c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+"/>
+<use x="225.03" y="81.31" xlink:href="#hd"/>
+<path d="M221.53 81.31v22.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M221.53 103.31c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+M221.53 97.91c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+"/>
+<use x="240.63" y="84.31" xlink:href="#hd"/>
+<path d="M237.13 84.31v20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M237.13 104.31c0.6 -5.6 9.6 -9 5.6 -18.4
+	c1.6 6 -1.3 11.6 -5.6 12.8
+"/>
+<use x="260.13" y="93.31" xlink:href="#hd"/>
+<path d="M263.63 93.31v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M263.63 73.31c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="291.03" y="84.31" xlink:href="#hd"/>
+<path d="M287.53 84.31v20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M287.53 104.31c0.6 -5.6 9.6 -9 5.6 -18.4
+	c1.6 6 -1.3 11.6 -5.6 12.8
+"/>
+<use x="310.53" y="93.31" xlink:href="#hd"/>
+<path d="M314.03 93.31v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M314.03 73.31c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="333.23" y="84.31" xlink:href="#hd"/>
+<path d="M329.73 84.31v20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M329.73 104.31c0.6 -5.6 9.6 -9 5.6 -18.4
+	c1.6 6 -1.3 11.6 -5.6 12.8
+"/>
+<use x="352.73" y="90.31" xlink:href="#hd"/>
+<path d="M356.23 90.31v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M356.23 69.31c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M356.23 74.71c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="369.23" y="93.31" xlink:href="#hd"/>
+<path d="M372.73 93.31v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M372.73 72.31c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M372.73 77.71c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="398.73" y="96.31" xlink:href="#hd"/>
+<circle fill="currentColor" cx="406.73" cy="96.31" r="1.2"/>
+<path d="M402.23 96.31v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M402.23 76.31c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="424.03" y="90.31" xlink:href="#hd"/>
+<path d="M427.53 90.31v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M427.53 69.31c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M427.53 74.71c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="440.53" y="93.31" xlink:href="#hd"/>
+<path d="M444.03 93.31v-20.00" stroke="currentColor" fill="none"/>
+<use x="477.33" y="96.31" xlink:href="#hd"/>
+<path d="M480.83 96.31v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M480.83 75.31c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M480.83 80.71c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="493.83" y="102.31" xlink:href="#hd"/>
+<path d="M497.33 102.31v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M497.33 81.31c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M497.33 86.71c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="510.33" y="96.31" xlink:href="#hd"/>
+<path d="M513.83 96.31v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M513.83 76.31c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="533.03" y="84.31" xlink:href="#hd"/>
+<path d="M529.53 84.31v20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M529.53 104.31c0.6 -5.6 9.6 -9 5.6 -18.4
+	c1.6 6 -1.3 11.6 -5.6 12.8
+"/>
+<use x="552.53" y="90.31" xlink:href="#hd"/>
+<path d="M556.03 90.31v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M556.03 69.31c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M556.03 74.71c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="571.53" y="84.31" xlink:href="#hd"/>
+<path d="M568.03 84.31v22.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M568.03 106.31c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+M568.03 100.91c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+"/>
+<use x="596.73" y="93.31" xlink:href="#hd"/>
+<path d="M600.23 93.31v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M600.23 73.31c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="619.53" y="84.31" xlink:href="#hd"/>
+<path d="M616.03 84.31v20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M616.03 104.31c0.6 -5.6 9.6 -9 5.6 -18.4
+	c1.6 6 -1.3 11.6 -5.6 12.8
+"/>
+<use x="638.93" y="93.31" xlink:href="#hd"/>
+<path d="M642.43 93.31v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M642.43 73.31c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="661.43" y="96.31" xlink:href="#hd"/>
+<path d="M664.93 96.31v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M664.93 75.31c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M664.93 80.71c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="677.93" y="102.31" xlink:href="#hd"/>
+<path d="M681.43 102.31v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M681.43 81.31c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M681.43 86.71c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<path stroke="currentColor" fill="none"
+	d="M294.73 179.28v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M470.03 179.28v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M694.93 179.28v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M13.33 179.28h681.60m-681.60 -6h681.60m-681.60 -6h681.60m-681.60 -6h681.60m-681.60 -6h681.60"/>
+</g>
+<g transform="scale(0.750)" stroke-width="0.70" font-family="Times" font-size="14.00" font-style="italic">
+<text x="13.33" y="138.28">6</text>
+<path stroke="currentColor" fill="none" stroke-dasharray="5,5"
+	d="M502.23 150.18c17.10 -12.34 173.46 -13.02 190.56 -0.84"/>
+<path stroke="currentColor" fill="none" stroke-dasharray="5,5"
+	d="M46.13 158.68c24.83 -17.91 343.08 -16.69 367.92 1.40"/>
+<use x="25.33" y="179.28" xlink:href="#tclef"/>
+<use x="40.33" y="167.28" xlink:href="#ft0"/>
+<defs>
+<path id="hl" stroke="currentColor" d="m-6 0h12"/>
+</defs>
+<use x="58.33" y="185.28" xlink:href="#hl"/>
+<use x="58.33" y="185.28" xlink:href="#hd"/>
+<path d="M61.83 185.28v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M61.83 165.28c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="108.83" y="176.28" xlink:href="#hd"/>
+<path d="M112.33 176.28v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M112.33 156.28c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="159.23" y="173.28" xlink:href="#hd"/>
+<path d="M162.73 173.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M162.73 152.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M162.73 157.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="194.93" y="176.28" xlink:href="#hd"/>
+<path d="M198.43 176.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M198.43 155.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M198.43 160.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="230.53" y="176.28" xlink:href="#hd"/>
+<path d="M234.03 176.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M234.03 155.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M234.03 160.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="266.23" y="182.28" xlink:href="#hd"/>
+<path d="M269.73 182.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M269.73 161.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M269.73 166.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="319.93" y="185.28" xlink:href="#hl"/>
+<use x="319.93" y="185.28" xlink:href="#hd"/>
+<circle fill="currentColor" cx="332.93" cy="182.28" r="1.2"/>
+<path d="M323.43 185.28v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M323.43 165.28c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="377.33" y="185.28" xlink:href="#hl"/>
+<use x="377.33" y="188.28" xlink:href="#hd"/>
+<path d="M380.83 188.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M380.83 167.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M380.83 172.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="413.03" y="185.28" xlink:href="#hl"/>
+<use x="413.03" y="185.28" xlink:href="#hd"/>
+<path d="M416.53 185.28v-20.00" stroke="currentColor" fill="none"/>
+<use x="495.23" y="170.28" xlink:href="#hd"/>
+<path d="M498.73 170.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M498.73 149.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M498.73 154.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="530.93" y="173.28" xlink:href="#hd"/>
+<path d="M534.43 173.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M534.43 152.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M534.43 157.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="566.53" y="176.28" xlink:href="#hd"/>
+<path d="M570.03 176.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M570.03 155.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M570.03 160.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="602.23" y="170.28" xlink:href="#hd"/>
+<path d="M605.73 170.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M605.73 149.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M605.73 154.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="637.93" y="173.28" xlink:href="#hd"/>
+<path d="M641.43 173.28v-20.00" stroke="currentColor" fill="none"/>
+<path stroke="currentColor" fill="none"
+	d="M221.23 259.28v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M387.23 259.28v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M571.43 259.28v-24.00"/>
+<path stroke="currentColor" fill="none" stroke-width="3"
+	d="M693.43 259.28v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M688.93 259.28v-24.00"/>
+<path stroke="currentColor" fill="none"
+	d="M13.33 259.28h681.60m-681.60 -6h681.60m-681.60 -6h681.60m-681.60 -6h681.60m-681.60 -6h681.60"/>
+<text x="13.33" y="218.28">9</text>
+<path stroke="currentColor" fill="none" stroke-dasharray="5,5"
+	d="M49.13 231.28c40.95 -17.35 565.73 -9.05 606.68 9.60"/>
+<use x="25.33" y="259.28" xlink:href="#tclef"/>
+<use x="40.33" y="247.28" xlink:href="#ft0"/>
+<use x="58.33" y="256.28" xlink:href="#hd"/>
+<path d="M61.83 256.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M61.83 235.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M61.83 240.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="83.43" y="262.28" xlink:href="#hd"/>
+<path d="M86.93 262.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M86.93 241.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M86.93 246.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="108.53" y="256.28" xlink:href="#hd"/>
+<path d="M112.03 256.28v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M112.03 236.28c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="144.03" y="244.28" xlink:href="#hd"/>
+<path d="M140.53 244.28v20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M140.53 264.28c0.6 -5.6 9.6 -9 5.6 -18.4
+	c1.6 6 -1.3 11.6 -5.6 12.8
+"/>
+<use x="176.03" y="250.28" xlink:href="#hd"/>
+<path d="M179.53 250.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M179.53 229.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M179.53 234.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="201.13" y="244.28" xlink:href="#hd"/>
+<path d="M197.63 244.28v22.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M197.63 266.28c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+M197.63 260.88c0.9 -3.7 9.1 -6.4 6 -12.4
+	c1 5.4 -4.2 8.4 -6 8.4
+"/>
+<use x="239.03" y="253.28" xlink:href="#hd"/>
+<path d="M242.53 253.28v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M242.53 233.28c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="274.53" y="244.28" xlink:href="#hd"/>
+<path d="M271.03 244.28v20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M271.03 264.28c0.6 -5.6 9.6 -9 5.6 -18.4
+	c1.6 6 -1.3 11.6 -5.6 12.8
+"/>
+<use x="306.53" y="253.28" xlink:href="#hd"/>
+<path d="M310.03 253.28v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M310.03 233.28c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="342.03" y="256.28" xlink:href="#hd"/>
+<path d="M345.53 256.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M345.53 235.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M345.53 240.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="367.13" y="262.28" xlink:href="#hd"/>
+<path d="M370.63 262.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M370.63 241.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M370.63 246.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="405.03" y="265.28" xlink:href="#hl"/>
+<use x="405.03" y="265.28" xlink:href="#hd"/>
+<path d="M408.53 265.28v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M408.53 245.28c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="440.53" y="256.28" xlink:href="#hd"/>
+<path d="M444.03 256.28v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M444.03 236.28c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="476.03" y="253.28" xlink:href="#hd"/>
+<path d="M479.53 253.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M479.53 232.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M479.53 237.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="501.13" y="256.28" xlink:href="#hd"/>
+<path d="M504.63 256.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M504.63 235.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M504.63 240.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="526.23" y="256.28" xlink:href="#hd"/>
+<path d="M529.73 256.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M529.73 235.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M529.73 240.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="551.33" y="262.28" xlink:href="#hd"/>
+<path d="M554.83 262.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M554.83 241.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M554.83 246.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="589.23" y="265.28" xlink:href="#hl"/>
+<use x="589.23" y="265.28" xlink:href="#hd"/>
+<circle fill="currentColor" cx="602.23" cy="262.28" r="1.2"/>
+<path d="M592.73 265.28v-20.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="	M592.73 245.28c0.6 5.6 9.6 9 5.6 18.4
+	c1.6 -6 -1.3 -11.6 -5.6 -12.8
+"/>
+<use x="629.63" y="265.28" xlink:href="#hl"/>
+<use x="629.63" y="268.28" xlink:href="#hd"/>
+<path d="M633.13 268.28v-21.00" stroke="currentColor" fill="none"/>
+<path fill="currentColor"
+	d="M633.13 247.28c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+M633.13 252.68c0.9 3.7 9.1 6.4 6 12.4
+	c1 -5.4 -4.2 -8.4 -6 -8.4
+"/>
+<use x="654.73" y="265.28" xlink:href="#hl"/>
+<use x="654.73" y="265.28" xlink:href="#hd"/>
+<path d="M658.23 265.28v-20.00" stroke="currentColor" fill="none"/>
+</g>
+</svg>
